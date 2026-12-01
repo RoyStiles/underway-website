@@ -4,11 +4,14 @@
   "ownerName": "UnderwayApps LLC",
   "appStoreUrl": "",
   "playStoreUrl": "",
+  "radiomateAppStoreUrl": "",
+  "radiomatePlayStoreUrl": "",
   "instagramUrl": "https://www.instagram.com/underwayapps/",
   "facebookUrl": "https://www.facebook.com/profile.php?id=61596876204786",
   "cloudflareAnalyticsToken": "773e6ab4299f4438937f1b35236b8722",
   "supabaseUrl": "https://dftjpckqdblqunxfqvzb.supabase.co",
   "supabasePublishableKey": "sb_publishable_YvjcSRHPW19xHYCxruYcUA_ZR_2ANPc",
   "lastUpdated": "November 29, 2026",
-  "privacyUpdated": "December 1, 2026"
+  "privacyUpdated": "December 1, 2026",
+  "radiomatePrivacyUpdated": "December 1, 2026"
 }

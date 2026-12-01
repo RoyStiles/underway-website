@@ -54,6 +54,9 @@ const tokens = {
   googleBadge: badge(cfg.playStoreUrl, 'Google Play', 'google'),
   appleQr: qrBlock('apple', cfg.appStoreUrl, 'the App Store'),
   googleQr: qrBlock('google', cfg.playStoreUrl, 'Google Play'),
+  // RadioMate (free sister app): its own store links, blank = "Coming soon", same rule as SlipMate's.
+  radiomateAppleBadge: badge(cfg.radiomateAppStoreUrl, 'App Store', 'apple'),
+  radiomateGoogleBadge: badge(cfg.radiomatePlayStoreUrl, 'Google Play', 'google'),
   appleHref: cfg.appStoreUrl || '/',
   googleHref: cfg.playStoreUrl || '/',
   // Cloudflare Web Analytics: off while the token is blank. When it is set, every page gets Cloudflare's
@@ -124,7 +127,8 @@ for (const f of fs.readdirSync(pagesDir)) {
         : null;
       return data ? `<script type="application/ld+json">${JSON.stringify(data)}</script>` : '';
     })
-    .replaceAll('{{pageTitle}}', meta.title ? `${meta.title} · SlipMate` : 'SlipMate: Your boat. Always ready. Wherever you are.')
+    // Pages for another app (<!-- brand: RadioMate -->) end their tab title with that app's name instead of SlipMate.
+    .replaceAll('{{pageTitle}}', meta.title ? `${meta.title} · ${meta.brand ?? 'SlipMate'}` : 'SlipMate: Your boat. Always ready. Wherever you are.')
     .replaceAll('{{pageDescription}}', meta.description ?? 'Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.')
     .replace('{{bodyClass}}', meta.body ?? '')
     .replace('{{content}}', () => shots(body));
