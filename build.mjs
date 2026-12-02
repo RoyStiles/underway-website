@@ -20,6 +20,8 @@ const qrOpts = { type: 'svg', margin: 2, errorCorrectionLevel: 'M', color: { dar
 const qrs = {
   apple: cfg.appStoreUrl,
   google: cfg.playStoreUrl,
+  'radiomate-apple': cfg.radiomateAppStoreUrl,
+  'radiomate-google': cfg.radiomatePlayStoreUrl,
   get: placeholder(cfg.siteUrl) ? '' : `${cfg.siteUrl.replace(/\/$/, '')}/get`,
 };
 for (const [name, url] of Object.entries(qrs)) {
@@ -57,6 +59,8 @@ const tokens = {
   // RadioMate (free sister app): its own store links, blank = "Coming soon", same rule as SlipMate's.
   radiomateAppleBadge: badge(cfg.radiomateAppStoreUrl, 'App Store', 'apple'),
   radiomateGoogleBadge: badge(cfg.radiomatePlayStoreUrl, 'Google Play', 'google'),
+  radiomateAppleQr: qrBlock('radiomate-apple', cfg.radiomateAppStoreUrl, 'the App Store'),
+  radiomateGoogleQr: qrBlock('radiomate-google', cfg.radiomatePlayStoreUrl, 'Google Play'),
   appleHref: cfg.appStoreUrl || '/',
   googleHref: cfg.playStoreUrl || '/',
   // Cloudflare Web Analytics: off while the token is blank. When it is set, every page gets Cloudflare's
