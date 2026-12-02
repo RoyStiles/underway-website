@@ -222,11 +222,11 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
 <!-- Sends iPhones to the App Store and Android phones to Google Play. One QR code for print (boat, business card). -->
 <h1>Get SlipMate</h1>
 <p class="muted">Taking you to the right store for your phone…</p>
-<div class="stores"><span class="store soon" aria-disabled="true"><span class="small">Coming soon to</span><span class="big">App Store</span></span><span class="store soon" aria-disabled="true"><span class="small">Coming soon to</span><span class="big">Google Play</span></span></div>
+<div class="stores"><a class="store" href="https://apps.apple.com/app/id6840440616"><span class="small">Download on the</span><span class="big">App Store</span></a><span class="store soon" aria-disabled="true"><span class="small">Coming soon to</span><span class="big">Google Play</span></span></div>
 <script>
 (function () {
   var ua = navigator.userAgent || '';
-  var apple = '/', google = '/';
+  var apple = 'https://apps.apple.com/app/id6840440616', google = '/';
   var go = /iPhone|iPad|iPod/i.test(ua) ? apple : /Android/i.test(ua) ? google : '';
   if (go && go !== '/') location.replace(go);
 })();
