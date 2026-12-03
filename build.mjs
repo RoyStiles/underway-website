@@ -30,8 +30,10 @@ for (const [name, url] of Object.entries(qrs)) {
 }
 
 // ---- Store buttons and QR blocks (live link when set, "coming soon" when not) ----
-const badge = (url, label, store) => url
-  ? `<a class="store" href="${url}"><span class="small">${store === 'apple' ? 'Download on the' : 'Get it on'}</span><span class="big">${label}</span></a>`
+// A live button can go through a counting page (href = that page) so each tap shows up as a page view in
+// Cloudflare Web Analytics; the counting page then forwards to the store. QR codes and /get still go straight to the store.
+const badge = (url, label, store, href = url) => url
+  ? `<a class="store" href="${href}"><span class="small">${store === 'apple' ? 'Download on the' : 'Get it on'}</span><span class="big">${label}</span></a>`
   : `<span class="store soon" aria-disabled="true"><span class="small">Coming soon to</span><span class="big">${label}</span></span>`;
 const qrBlock = (key, url, label) => url
   ? `<figure class="qr"><img src="qr/${key}.svg" alt="QR code for ${label}" width="160" height="160"><figcaption>Scan for ${label}</figcaption></figure>`
@@ -52,7 +54,9 @@ const tokens = {
     ? `<h2>Follow SlipMate</h2>\n<p>News, tips and new features: ${socials.map((s) => `<a ${socialAttrs(s)}>${s.name}</a>`).join(' and ')}.</p>`
     : '',
   year: new Date().getFullYear(),
-  appleBadge: badge(cfg.appStoreUrl, 'App Store', 'apple'),
+  // SlipMate's App Store button goes through app-store.html, which counts the tap and forwards to the App Store.
+  appleBadge: badge(cfg.appStoreUrl, 'App Store', 'apple', 'app-store.html'),
+  appleDirectBadge: badge(cfg.appStoreUrl, 'App Store', 'apple'),
   googleBadge: badge(cfg.playStoreUrl, 'Google Play', 'google'),
   appleQr: qrBlock('apple', cfg.appStoreUrl, 'the App Store'),
   googleQr: qrBlock('google', cfg.playStoreUrl, 'Google Play'),
