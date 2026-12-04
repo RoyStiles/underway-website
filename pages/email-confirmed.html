@@ -1,0 +1,63 @@
+<!-- title: Your email link -->
+<!-- description: Where the links in SlipMate account emails end up. -->
+<!-- robots: noindex -->
+<!-- The home page sends people here after they tap a link in a SlipMate account email (see authLanding in build.mjs). -->
+<!-- Only one of these blocks shows. The first is what a direct visit gets, so it never claims anything was confirmed. -->
+<div class="result">
+<img src="icon.png" alt="" width="88" height="88">
+
+<section data-state="none">
+<h1>Go back to the SlipMate app</h1>
+<p class="next">If you just tapped a link in an email from SlipMate, open the app and sign in.</p>
+</section>
+
+<section data-state="signup" hidden>
+<h1>Email confirmed.</h1>
+<p class="next">Now go back to the SlipMate app and sign in.</p>
+<p class="muted">Use the email and password you created your account with. You can close this page.</p>
+</section>
+
+<section data-state="email-change" hidden>
+<h1>New email confirmed.</h1>
+<p class="next">Now go back to the SlipMate app.</p>
+<p class="muted">From now on, sign in with your new email address. You can close this page.</p>
+</section>
+
+<section data-state="one-more" hidden>
+<h1>One more step.</h1>
+<p class="next">We sent a link to your other email address too. Tap that one to finish changing your email.</p>
+</section>
+
+<section data-state="done" hidden>
+<h1>Link accepted.</h1>
+<p class="next">Now go back to the SlipMate app and sign in.</p>
+</section>
+
+<section data-state="expired" hidden>
+<h1>This link no longer works.</h1>
+<p class="next">It has expired or was already used. Go back to the SlipMate app and try signing in: your email may already be confirmed.</p>
+<p class="muted"><strong>New account and the app says your email isn’t confirmed?</strong> Tap <strong>New to SlipMate? Start Your Free Trial</strong> and create the account again with the same email and password. We’ll send a new link.</p>
+<p class="muted"><strong>Changing your email address?</strong> Ask for the change again in the app under <strong>Settings › Account</strong>.</p>
+<p class="muted">Still stuck? Email <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.</p>
+</section>
+
+<section data-state="problem" hidden>
+<h1>That link didn’t work.</h1>
+<p class="next">Go back to the SlipMate app and try signing in.</p>
+<p class="muted">Still stuck? Email <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.</p>
+</section>
+</div>
+<style>
+.result{max-width:520px;margin:12px auto;text-align:center}
+.result img{border-radius:20px;margin-bottom:18px}
+.result .next{font-size:23px;font-weight:700;line-height:1.35}
+</style>
+{{authLanding}}
+<script>
+(function () {
+  var want = location.search.slice(1);
+  var blocks = Array.prototype.slice.call(document.querySelectorAll('.result [data-state]'));
+  if (!blocks.some(function (b) { return b.getAttribute('data-state') === want; })) return;
+  blocks.forEach(function (b) { b.hidden = b.getAttribute('data-state') !== want; });
+})();
+</script>

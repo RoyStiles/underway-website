@@ -2,6 +2,9 @@
 
 Plain HTML pages for the store listings: home (store buttons + QR codes), Tour the App, User Guides, Privacy Policy, Terms, Support, Delete account, and `/get` (one QR code that sends iPhones to the App Store and Android phones to Google Play). The menu in the title bar is in `pages/_layout.html`, so it is the same on every page.
 
+## Links in account emails
+The confirmation links in the app’s emails send people to the home page (the Site URL in Supabase). A small script there (`authLanding` in `build.mjs`) takes the sign-in details out of the address and moves the visitor to `email-confirmed.html`, which tells them to go back to the app. It covers sign-up, email change and expired links. Keep `{{authLanding}}` at the top of `pages/index.html`.
+
 ## Screenshots on Tour the App
 Each section of `pages/tour.html` has a slot such as `{{shot:tour-home|caption}}`. Until a picture is added it shows a dashed "Screenshot coming soon" box with the file name it is waiting for.
 To add one: save the phone screenshot as `pages/screenshots/<slot name>.webp` (`.png` or `.jpg` also work), for example `pages/screenshots/tour-home.webp`, then run `npm run build`. The build lists the slots still waiting. The slots are: tour-home, tour-offline, tour-setup, tour-vessel, tour-hours, tour-maintenance, tour-parts, tour-safety, tour-float-plan, tour-destinations, tour-fuel, tour-export. The same `{{shot:...}}` slot works on any page.
