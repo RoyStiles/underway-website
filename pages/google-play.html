@@ -1,0 +1,20 @@
+<!-- title: Opening Google Play -->
+<!-- robots: noindex -->
+<!-- Tap counter for the SlipMate Google Play button. Every Google Play button on the site links here, so each tap is
+     counted as a page view of /google-play in Cloudflare Web Analytics. The page then forwards to Google Play.
+     It waits for the page to finish loading (so the analytics script has sent its count) and goes on after 2.5 seconds
+     at most, so a visitor with an ad blocker still gets to the store. -->
+<h1>Opening Google Play…</h1>
+<p class="muted">If nothing happens, tap the button below.</p>
+<div class="stores">{{googleDirectBadge}}</div>
+<script>
+(function () {
+  var url = '{{googleHref}}';
+  if (!url || url === '/') return;
+  var gone = false;
+  function go() { if (!gone) { gone = true; location.replace(url); } }
+  if (document.readyState === 'complete') setTimeout(go, 300);
+  else window.addEventListener('load', function () { setTimeout(go, 300); });
+  setTimeout(go, 2500);
+})();
+</script>

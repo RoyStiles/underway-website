@@ -54,10 +54,11 @@ const tokens = {
     ? `<h2>Follow SlipMate</h2>\n<p>News, tips and new features: ${socials.map((s) => `<a ${socialAttrs(s)}>${s.name}</a>`).join(' and ')}.</p>`
     : '',
   year: new Date().getFullYear(),
-  // SlipMate's App Store button goes through app-store.html, which counts the tap and forwards to the App Store.
+  // SlipMate's store buttons go through app-store.html and google-play.html, which count the tap and forward to the store.
   appleBadge: badge(cfg.appStoreUrl, 'App Store', 'apple', 'app-store.html'),
   appleDirectBadge: badge(cfg.appStoreUrl, 'App Store', 'apple'),
-  googleBadge: badge(cfg.playStoreUrl, 'Google Play', 'google'),
+  googleBadge: badge(cfg.playStoreUrl, 'Google Play', 'google', 'google-play.html'),
+  googleDirectBadge: badge(cfg.playStoreUrl, 'Google Play', 'google'),
   appleQr: qrBlock('apple', cfg.appStoreUrl, 'the App Store'),
   googleQr: qrBlock('google', cfg.playStoreUrl, 'Google Play'),
   // RadioMate (free sister app): its own store links, blank = "Coming soon", same rule as SlipMate's.
