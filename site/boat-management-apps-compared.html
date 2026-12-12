@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boat Management Apps: How SlipMate Compares · SlipMate</title>
+<meta name="description" content="An honest comparison of SlipMate, YachtWave, Bosun's Mate, Boating Suite and engine-maker apps: price, platforms, offline use, maintenance, fuel, trips, and who each one suits best.">
+<link rel="canonical" href="https://underwayapps.com/boat-management-apps-compared.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SlipMate">
+<meta property="og:url" content="https://underwayapps.com/boat-management-apps-compared.html">
+<meta property="og:title" content="Boat Management Apps: How SlipMate Compares · SlipMate">
+<meta property="og:description" content="An honest comparison of SlipMate, YachtWave, Bosun's Mate, Boating Suite and engine-maker apps: price, platforms, offline use, maintenance, fuel, trips, and who each one suits best.">
+<meta property="og:image" content="https://underwayapps.com/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SlipMate: Your boat. Always ready. Wherever you are.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Boat Management Apps: How SlipMate Compares · SlipMate">
+<meta name="twitter:description" content="An honest comparison of SlipMate, YachtWave, Bosun's Mate, Boating Suite and engine-maker apps: price, platforms, offline use, maintenance, fuel, trips, and who each one suits best.">
+<meta name="twitter:image" content="https://underwayapps.com/share.png">
+<meta name="twitter:image:alt" content="SlipMate: Your boat. Always ready. Wherever you are.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Boat Management Apps: How SlipMate Compares","description":"An honest comparison of SlipMate, YachtWave, Bosun's Mate, Boating Suite and engine-maker apps: price, platforms, offline use, maintenance, fuel, trips, and who each one suits best.","url":"https://underwayapps.com/boat-management-apps-compared.html","mainEntityOfPage":"https://underwayapps.com/boat-management-apps-compared.html","image":"https://underwayapps.com/share.png","author":{"@type":"Organization","name":"UnderwayApps LLC","url":"https://underwayapps.com/","sameAs":["https://www.instagram.com/underwayapps/","https://www.facebook.com/profile.php?id=61596876204786"]},"publisher":{"@type":"Organization","name":"UnderwayApps LLC","url":"https://underwayapps.com/","sameAs":["https://www.instagram.com/underwayapps/","https://www.facebook.com/profile.php?id=61596876204786"],"logo":{"@type":"ImageObject","url":"https://underwayapps.com/icon.png"}}}</script>
+<link rel="icon" href="icon.png">
+<link rel="preload" href="fonts/Knewave_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+/* Same fonts as the app: Knewave for the SlipMate name, Barlow for text. Hosted here so visitors' browsers never call Google. */
+@font-face{font-family:Knewave;src:url(fonts/Knewave_400Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/Barlow_400Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/Barlow_600SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/Barlow_700Bold.ttf) format("truetype");font-weight:700 900;font-display:swap}
+.wordmark{font-family:Knewave,"Segoe Script",cursive;font-weight:400}
+:root{--bg:#F6F1E8;--card:#fff;--text:#16212B;--muted:#4F5B66;--accent:#1E6FA8;--ok:#2B7352;--border:#D9D2C6;--head:#4E6A8F;--onhead:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#111B24;--card:#1A2633;--text:#E6EBF1;--muted:#9AA8B6;--accent:#6BB8DE;--ok:#5FC08F;--border:#2B3A4A;--head:#1A2633;--onhead:#E6EBF1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.55 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+header{background:var(--head);color:var(--onhead)}
+.bar{max-width:880px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.bar a{color:var(--onhead);text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-size:26px;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:9px}
+/* Site menu: a button in the title bar opens a panel of links. With no JavaScript the links simply show in the bar. */
+.menu-wrap{position:relative}
+.menu-btn{display:none;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid rgba(255,255,255,.45);border-radius:10px;background:transparent;color:var(--onhead);font:600 16px Barlow,system-ui,sans-serif;cursor:pointer}
+.menu-btn:hover{background:rgba(255,255,255,.12)}
+.menu-btn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;fill:none}
+.menu-btn .x{display:none}.menu-btn[aria-expanded="true"] .x{display:block}.menu-btn[aria-expanded="true"] .bars{display:none}
+.js .menu-btn{display:inline-flex}
+#site-menu{display:flex;flex-wrap:wrap;gap:4px 14px}
+#site-menu a{font-size:15px;opacity:.92}
+#site-menu .sep{display:none}
+.js #site-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);z-index:20;flex-direction:column;flex-wrap:nowrap;gap:0;min-width:240px;background:var(--card);border:1px solid var(--border);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:6px}
+.js #site-menu.open{display:flex}
+.js #site-menu a{color:var(--text);opacity:1;font-size:17px;font-weight:600;padding:11px 14px;border-radius:9px}
+.js #site-menu a:hover{background:var(--bg)}
+.js #site-menu a[aria-current="page"]{color:var(--accent);background:var(--bg)}
+.js #site-menu .sep{display:block;height:1px;background:var(--border);margin:5px 8px}
+@media (max-width:520px){.menu-wrap{position:static}.bar{position:relative}.js #site-menu{left:16px;right:16px;top:calc(100% - 6px);min-width:0}}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header :focus-visible{outline-color:#fff}
+.js #site-menu a:focus-visible{outline-color:var(--accent);outline-offset:-3px}
+/* Screenshot slots on Tour the App and User Guides. A missing picture shows a labeled box until the file is added. */
+.shot{margin:18px auto;max-width:300px;text-align:center}
+.shot img{width:100%;height:auto;border-radius:18px;border:1px solid var(--border);display:block;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.shot .ph{aspect-ratio:9/19.5;border:2px dashed var(--border);border-radius:18px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:16px;color:var(--muted);font-size:15px}
+.shot .ph b{color:var(--text);font-size:16px}
+.shot .ph code{font-size:13px;word-break:break-all}
+.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.small{font-size:15px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Tour the App */
+.tour-hero{text-align:center;max-width:640px;margin:0 auto}
+.tour-hero .tagline{font-size:24px;font-weight:700;line-height:1.25;margin:4px 0 8px}
+.tour-hero .ready{max-width:560px;margin:10px auto 16px;text-align:left}
+/* Title centered over the card, with the Ready pill still at the right. */
+.ready .top.center{display:grid;grid-template-columns:1fr auto 1fr}
+.ready .top.center .pill{justify-self:end;white-space:nowrap}
+/* On a phone there is no room for both on one line: the pill goes under the centered title. */
+@media (max-width:480px){.ready .top.center{grid-template-columns:1fr;justify-items:center;gap:4px}.ready .top.center>span:first-child{display:none}.ready .top.center .pill{justify-self:center}}
+/* Yellow and red signals, in the app's own colors. */
+:root{--warn:#9A5B00;--bad:#B23A36}
+@media (prefers-color-scheme:dark){:root{--warn:#E8AC4C;--bad:#F08583}}
+.ready .part.warn svg{stroke:var(--warn)}.ready .part.warn span{color:var(--warn);font-weight:700}
+.ready .part.stop svg{stroke:var(--bad)}.ready .part.stop span{color:var(--bad);font-weight:700}
+.ready .pill.stop{background:#C0453F;border-color:#C0453F;color:#fff}
+.ready .pill.warn{background:#E8AC4C;border-color:#C98F2E;color:#3a2c00}
+/* A tour section with the picture under the text, full width (Boat Readiness). */
+.tour-sec.stack{grid-template-columns:1fr}
+.readiness-demo{margin:4px auto 0;max-width:560px;width:100%}
+.readiness-demo figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
+.tour-sec{display:grid;grid-template-columns:1fr 280px;gap:32px;align-items:center;margin:44px 0;padding-top:28px;border-top:1px solid var(--border);scroll-margin-top:12px}
+.tour-sec.flip>div{order:2}
+.tour-sec h2{margin-top:0}
+.tour-sec ul{padding-left:22px}.tour-sec li{margin:5px 0}
+.tour-sec .shot{margin:0 auto;width:100%}
+@media (max-width:720px){.tour-sec{grid-template-columns:1fr;gap:8px}.tour-sec.flip>div{order:0}.tour-sec .shot{max-width:260px}}
+.pricing{margin:44px 0;padding-top:28px;border-top:1px solid var(--border)}
+.pricing .card{max-width:560px}.pricing .card ul{margin:8px 0;padding-left:22px}.pricing .card li{color:var(--text)}
+.tour-end{margin-top:40px;padding-top:28px;border-top:1px solid var(--border)}
+/* User Guides */
+.toc{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 18px;margin:16px 0 8px}
+.toc h2{margin:4px 0 6px;font-size:20px}
+.toc ol{margin:0;padding-left:22px;columns:2 260px;column-gap:28px}
+.toc li{margin:3px 0;break-inside:avoid}.toc ol ol{columns:auto;padding-left:18px;font-size:16px}
+.guide h2{font-size:26px;margin:46px 0 8px;padding-top:18px;border-top:1px solid var(--border)}
+.guide h3{font-size:20px;margin:28px 0 6px}
+/* Links to a topic leave a little space above the heading. */
+.guide [id]{scroll-margin-top:12px}
+.guide .anchor{font-size:.75em;margin-left:8px;text-decoration:none;color:var(--muted);opacity:.7}
+.guide .anchor:hover,.guide .anchor:focus{opacity:1;color:var(--accent)}
+.guide ol>li,.guide ul>li{margin:5px 0}
+.guide .note{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:10px;padding:10px 14px;margin:14px 0;font-size:16px}
+.guide .top{font-size:14px;display:inline-block;margin-top:8px}
+.guide dl{margin:8px 0}.guide dt{font-weight:700;margin-top:8px}.guide dd{margin:2px 0 0 18px}
+.guide table{margin:10px 0}
+/* Boating Guides: articles for boat owners, and the cards that link to them */
+.article h1{margin-bottom:10px}
+.article h2{font-size:23px;margin:34px 0 8px}
+.article h3{font-size:18px;margin:20px 0 4px}
+.article [id]{scroll-margin-top:12px}
+.article ul>li,.article ol>li{margin:4px 0}
+.article table{margin:10px 0}
+.article .crumbs{font-size:15px;margin:0 0 6px}
+.article .cta{margin:34px 0 16px;border-left:4px solid var(--accent)}
+.article .cta h2{margin:0 0 6px;font-size:20px}.article .cta p{color:var(--text);font-size:17px}
+.article .fine{margin-top:18px}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card h3{color:var(--accent)}a.card:hover{border-color:var(--accent)}
+/* Business card page (/card): what the NFC tag on Roy's business card opens. Phone first, one narrow column. */
+.cardpage main{max-width:460px;padding-top:24px}
+.vcard{text-align:center}
+.vcard .icon{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 20px rgba(0,0,0,.2);display:block;margin:0 auto 12px}
+.vcard h1{margin:0;font-size:34px}
+.vcard .title{margin:4px 0 0;font-size:17px;color:var(--muted);font-weight:600}
+.vcard .org{margin:0;font-size:19px;font-weight:600}
+.vcard .what{margin:2px 0 0;font-size:16px}
+.vcard svg,.apps svg.go{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.vcard svg .dot,.vcard svg .fill{fill:currentColor;stroke:none}
+.vcard .btn.save{display:flex;width:100%;gap:10px;margin-top:20px;min-height:54px;font-size:19px}
+.vcard .acts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.vcard .acts a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:64px;border:1px solid var(--border);border-radius:12px;background:var(--card);color:var(--text);font-size:15px;font-weight:600;text-decoration:none}
+.vcard .acts a:hover{border-color:var(--accent);color:var(--accent)}
+.apps{margin-top:28px;padding-top:20px;border-top:1px solid var(--border)}
+a.card.app{display:flex;align-items:center;gap:14px;margin:12px 0}
+a.card.app:hover{border-color:var(--accent)}
+.app img{width:60px;height:60px;border-radius:14px;flex:none}
+.app .wordmark{display:block;font-size:26px;line-height:1.1;color:var(--text)}
+.app .line{display:block;font-size:15px;color:var(--muted);line-height:1.35}
+.app .go{margin-left:auto;color:var(--accent)}
+.apps .stores{gap:10px;margin:0 0 22px}
+.apps .store{flex:1 1 0;min-width:0;padding:8px 12px}.apps .store .big{font-size:19px}
+main{max-width:880px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:36px;line-height:1.15;margin:0 0 12px}
+h2{font-size:22px;margin:32px 0 8px}
+p,li{color:var(--text)}
+.muted{color:var(--muted)}
+.banner{position:relative;margin:-28px -16px 0;min-height:clamp(200px,38vw,380px);overflow:hidden;background:#1E9BF0}
+/* A light shade over the photo so the white text on it stays readable */
+.banner::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,20,30,.68) 0%,rgba(10,20,30,.58) 42%,rgba(10,20,30,.2) 70%,rgba(10,20,30,.1) 100%)}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block}
+.hero .icon{margin-top:-56px;position:relative;border:4px solid var(--bg)}
+/* The tagline, description and Boat Readiness card sit on the photo, centered between the title bar and the top of the app icon (which overlaps the photo by 56px). The photo grows to fit them. */
+.banner-card{position:relative;z-index:2;min-height:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:28px 16px 84px;text-align:center}
+.banner .tagline{margin:0;max-width:620px;color:#fff;font-size:30px;font-weight:700;line-height:1.2;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.banner .lead{margin:0 0 6px;max-width:560px;color:#fff;font-size:19px;font-weight:600;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.75)}
+.banner .ready{width:100%;max-width:560px;text-align:left;box-shadow:0 8px 28px rgba(0,0,0,.3)}
+@media (max-width:600px){.banner .tagline{font-size:25px}.banner .lead{font-size:17px}}
+.feature{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:center;margin:36px 0}
+.feature img{width:100%;height:auto;border-radius:14px;border:1px solid var(--border);display:block}
+.feature h2{margin-top:0}
+.hero{text-align:center;padding:0 0 8px}
+.hero img.icon{width:112px;height:112px;border-radius:26px;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.hero p.tagline{font-size:26px;font-weight:700;line-height:1.25;max-width:560px;margin:4px auto 10px}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:560px;margin:0 auto 20px}
+.stores{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.store{display:inline-flex;flex-direction:column;background:#111;color:#fff;text-decoration:none;border:1px solid #444;border-radius:12px;padding:8px 22px;min-width:190px;text-align:left}
+.store .small{font-size:12px;opacity:.85}.store .big{font-size:22px;font-weight:700;line-height:1.2}
+.store.soon{opacity:.55}
+.qrs{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin:24px 0}
+.qr{margin:0;text-align:center}
+.qr img,.qr .qrbox{width:160px;height:160px;border-radius:10px;border:1px solid var(--border);background:#fff;display:block;margin:0 auto 6px}
+.qr .qrbox{display:flex;align-items:center;justify-content:center;padding:12px;font-size:13px;color:#4F5B66;background:var(--card)}
+.qr figcaption{font-size:14px;color:var(--muted);max-width:170px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:16px;padding:10px 26px;border:0;border-radius:12px;background:var(--accent);color:#fff;font:700 18px Barlow,system-ui,sans-serif;cursor:pointer}
+@media (prefers-color-scheme:dark){.btn{color:#0B1620}}
+.btn:hover{filter:brightness(1.08)}.btn:disabled{opacity:.6;cursor:wait}
+a.btn{text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.grid .wide{grid-column:span 2}
+@media (max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.grid{grid-template-columns:1fr}.grid .wide{grid-column:auto}}
+/* Boat Readiness card: a copy of the one on the app's Home screen */
+.ready{display:flex;flex-direction:column;gap:8px;justify-content:center}
+/* The readiness card sits in the top section, right under the tagline. */
+.hero .ready{max-width:560px;margin:6px auto 18px;text-align:left}
+.ready .top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ready .top strong{font-size:17px}
+.ready .pill{border:1px solid var(--ok);color:var(--ok);border-radius:999px;padding:1px 11px;font-size:13px;font-weight:700}
+.ready .parts{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:center}
+.ready .part{display:flex;flex-direction:column;align-items:center;gap:1px}
+.ready .part svg{width:26px;height:26px;stroke:var(--ok);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:2px}
+.ready .part b{font-size:15px}.ready .part span{font-size:13px;color:var(--ok);font-weight:500}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:15.5px}
+.legal a{display:block;padding:12px 0;border-bottom:1px solid var(--border);text-decoration:none;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15.5px;background:var(--card)}
+th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:14px}
+footer div{max-width:880px;margin:0 auto;padding:18px 16px;display:flex;gap:16px;flex-wrap:wrap}
+footer .sp{margin-right:auto}
+footer div{align-items:center}
+footer .social{display:inline-flex;gap:6px;margin-left:4px}
+footer .social a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:9px;color:var(--muted)}
+footer .social a:hover,footer .social a:focus-visible{color:var(--accent);background:var(--card)}
+footer .social svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9}
+footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
+</style>
+</head>
+<body class="">
+<header><div class="bar">
+  <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="wordmark">SlipMate</span></a>
+  <div class="menu-wrap">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">
+      <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      <span>Menu</span>
+    </button>
+    <nav id="site-menu" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="tour.html">Tour the App</a>
+      <a href="user-guides.html">User Guides</a>
+      <a href="boating-guides.html">Boating Guides</a>
+      <a href="support.html">Support</a>
+      <a href="radiomate.html">RadioMate</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="delete-account.html">Delete Account</a>
+    </nav>
+  </div>
+</div></header>
+<main>
+<article class="article">
+<p class="crumbs"><a href="boating-guides.html">Boating Guides</a></p>
+<h1>Boat Management Apps: How SlipMate Compares</h1>
+<p>We make SlipMate, so we’re not neutral. This page tries to be fair anyway: it shows where SlipMate fits, where another app is the better choice, and what each one costs. Everything about other apps comes from their own App Store listing or pricing page.</p>
+<p>Prices and features checked December 4, 2026. Apps change often, so check the store listing before you buy.</p>
+<h2>The short version</h2>
+<ul>
+<li><strong>SlipMate</strong> suits owners who look after one or two boats themselves and want service, parts, safety gear, documents, fuel and trips in one place, fully usable with no signal.</li>
+<li><strong>YachtWave</strong> suits owners who run several boats with crew, or who want to work in a web browser.</li>
+<li><strong>Bosun’s Mate</strong> suits iPhone and iPad owners who want co-captain sharing.</li>
+<li><strong>Engine-maker apps</strong> (such as Mercury or Yamaha Siren) suit owners whose engines and hardware come from that one maker and who want engine hours read automatically.</li>
+</ul>
+<h2>Side by side</h2>
+<p>“Not stated” means the app’s listing or pricing page doesn’t mention it. It may still exist.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>SlipMate</th>
+<th>YachtWave</th>
+<th>Bosun’s Mate</th>
+<th>Boating Suite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Platforms</td>
+<td>iPhone and Android</td>
+<td>iPhone, Android and web</td>
+<td>iPhone and iPad</td>
+<td>iPhone, iPad and Mac</td>
+</tr>
+<tr>
+<td>Boats</td>
+<td>Up to 2, each including its tender and kicker engines</td>
+<td>Free: 1 boat and 2 tenders. Ultimate: unlimited</td>
+<td>Not stated</td>
+<td>Several</td>
+</tr>
+<tr>
+<td>Maintenance by hours and calendar</td>
+<td>Yes, whichever comes first, with hours per engine</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Maintenance log</td>
+</tr>
+<tr>
+<td>Manufacturer service schedules</td>
+<td>AI reads your engine manual and suggests intervals and part numbers</td>
+<td>Paid plans only</td>
+<td>Not stated</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>Add and edit with no signal</td>
+<td>Yes, syncs when back in range</td>
+<td>Read only. Saving a change needs a connection</td>
+<td>Yes, syncs later</td>
+<td>Yes, iCloud sync</td>
+</tr>
+<tr>
+<td>Parts on hand</td>
+<td>Yes, with low-stock warnings</td>
+<td>Yes</td>
+<td>Yes, OEM and aftermarket numbers</td>
+<td>Shopping list</td>
+</tr>
+<tr>
+<td>Safety gear and document expiry</td>
+<td>Yes, with reminders</td>
+<td>Not stated</td>
+<td>Not stated</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>Fuel log and efficiency</td>
+<td>Yes, with miles per gallon by RPM</td>
+<td>Fuel as an expense, paid plans</td>
+<td>Yes, per engine</td>
+<td>Fuel log</td>
+</tr>
+<tr>
+<td>Trip log</td>
+<td>Yes, entered by you</td>
+<td>Paid plans. Automatic with their YachtLINK device</td>
+<td>Yes</td>
+<td>Yes, with GPS route tracking</td>
+</tr>
+<tr>
+<td>Float plans</td>
+<td>Yes, sent by text or email</td>
+<td>Not stated</td>
+<td>Not stated</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>Saved marinas and slip notes</td>
+<td>Yes, plus nearby marinas with no signal</td>
+<td>Not stated</td>
+<td>Destinations in trip logs</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>Crew or co-owner sharing</td>
+<td>Not yet</td>
+<td>Yes, 3 crew on the free plan</td>
+<td>Yes, read-only or full edit</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>AI from receipts and manuals</td>
+<td>Yes, optional. Nothing is added until you accept it</td>
+<td>Not stated</td>
+<td>Receipt scanning</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>Data export</td>
+<td>A zip file of CSVs with all your records, and a full PDF report</td>
+<td>Not stated</td>
+<td>Not stated</td>
+<td>Per-boat reports</td>
+</tr>
+<tr>
+<td>Track record</td>
+<td>New: released November 2026</td>
+<td>Since 2023, well reviewed</td>
+<td>New: released June 2026</td>
+<td>Last updated March 2025</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>$59.99 a year or $7.99 a month</td>
+<td>Personal: free. Plus: $29 a month. Ultimate: $49 per boat a month</td>
+<td>Free base app. Pro: $49.99 a year</td>
+<td>$59.99 a year or $7.99 a month</td>
+</tr>
+<tr>
+<td>Free trial</td>
+<td>30 days</td>
+<td>15 days on paid plans</td>
+<td>7 days of Pro</td>
+<td>Not stated</td>
+</tr>
+</tbody>
+</table>
+<h2>Where another app is the better choice</h2>
+<ul>
+<li><strong>Several people keep the records.</strong> YachtWave and Bosun’s Mate both let crew or a co-owner share the boat. SlipMate doesn’t yet.</li>
+<li><strong>You want engine hours read automatically.</strong> Engine-maker apps from Mercury, Yamaha and others read hours and fault codes from their own hardware. SlipMate asks you to type the hours in.</li>
+<li><strong>You want your route drawn on a map.</strong> Boating Suite records trips by GPS. SlipMate’s trip log is entered by you.</li>
+<li><strong>You need charts and routing.</strong> SlipMate isn’t a navigation app. Use a chart app such as Navionics, Aqua Map or Argo alongside it.</li>
+<li><strong>You run a fleet or a crewed yacht.</strong> SlipMate covers up to two boats, each with its tender and kicker. YachtWave’s Ultimate and Operations plans are built for more.</li>
+</ul>
+<h2>Where SlipMate fits best</h2>
+<h3>You just bought a used boat</h3>
+<p>Most used boats come with little or no service history. Pick your boat and engines in Boat Setup, let AI read the engine manual or the last work order, and you have a schedule, a parts list and a starting set of engine hours in an evening.</p>
+<h3>Your boat has engines and gear from different makers</h3>
+<p>An engine-maker app covers its own engines. SlipMate keeps everything aboard in one place: main engines, a generator, a dinghy engine or kicker, transmissions, electronics and pumps, each with its own hours and services.</p>
+<h3>Your twin engines don’t have the same hours</h3>
+<p>Each engine keeps its own hour-meter history, and each service is measured on one engine, on whichever propulsion engine has the most hours, or by the calendar alone.</p>
+<h3>You’re often out of signal</h3>
+<p>Everything is saved on your phone first. You can log a service at an anchorage, look up a part number in the engine room or show your insurance papers at a fuel dock with no bars at all.</p>
+<h3>You want to know if the boat is ready before you leave</h3>
+<p>Boat Readiness shows overdue services, expired safety gear, low spares and lapsed documents at a glance, and your phone can remind you before anything comes due.</p>
+<h3>You plan to sell the boat one day</h3>
+<p>A dated service record and a full PDF report give a buyer or surveyor the history most used boats are missing.</p>
+<h2>Pricing in brief</h2>
+<p>SlipMate is one subscription with every feature: $59.99 a year or $7.99 a month through the App Store or Google Play, after a 30-day free trial. It covers up to two boats, and each boat’s tender and kicker engines are included. If your subscription ends, you can still view and export everything you entered. See the <a href="tour.html">Tour the App</a> page for what’s included, and the <a href="terms.html">Terms of Use</a> for the details.</p>
+<h2>Try SlipMate free for 30 days</h2>
+<p>Set up your boat, bring in your records and see how it fits before you pay. Available now on iPhone and Android. See it first on the <a href="tour.html">Tour the App</a> page.</p>
+<p>Other apps’ names belong to their owners. Their details come from their App Store listings and pricing pages as of December 4, 2026. If something here is out of date, please tell us at <a href="support.html">Support</a> and we’ll correct it.</p>
+<p>More <a href="boating-guides.html">guides for boat owners</a>.</p>
+</article>
+
+</main>
+<footer><div>
+  <span class="sp">© 2026 UnderwayApps LLC</span>
+  <a href="tour.html">Tour the App</a><a href="user-guides.html">User Guides</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account.html">Delete account</a><a href="support.html">Support</a><a href="radiomate.html">RadioMate</a><span class="social"><a href="https://www.instagram.com/underwayapps/" rel="me noopener" target="_blank" aria-label="SlipMate on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="dot"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596876204786" rel="me noopener" target="_blank" aria-label="SlipMate on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.5h2.5V21h3.6v-6.5h2.4l.5-3.5h-2.9V9.2c0-.4.3-.7.7-.7z" class="fill"/></svg></a></span>
+</div></footer>
+<script>
+/* Site menu: the button opens and closes it; Escape, a click outside, tabbing away or picking a link closes it. The page you are on is marked. */
+(function () {
+  var btn = document.querySelector('.menu-btn'), menu = document.getElementById('site-menu');
+  if (!btn || !menu) return;
+  var page = function (p) { return (p.split('/').pop() || 'index').replace(/\.html$/, '') || 'index'; };
+  var here = page(location.pathname);
+  menu.querySelectorAll('a').forEach(function (a) { if (page(a.getAttribute('href')) === here) a.setAttribute('aria-current', 'page'); });
+  function setOpen(open, focusButton) {
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    if (open) menu.querySelector('a').focus();
+    else if (focusButton) btn.focus();
+  }
+  btn.addEventListener('click', function () { setOpen(btn.getAttribute('aria-expanded') !== 'true'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('open')) setOpen(false, true); });
+  document.addEventListener('click', function (e) { if (menu.classList.contains('open') && !menu.contains(e.target) && !btn.contains(e.target)) setOpen(false); });
+  menu.addEventListener('focusout', function (e) { if (e.relatedTarget && !menu.contains(e.relatedTarget) && e.relatedTarget !== btn) setOpen(false); });
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "773e6ab4299f4438937f1b35236b8722"}'></script>
+</body>
+</html>
