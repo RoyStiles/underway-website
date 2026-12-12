@@ -217,6 +217,11 @@ a.btn{text-decoration:none}
 .legal a{display:block;padding:12px 0;border-bottom:1px solid var(--border);text-decoration:none;font-weight:600}
 table{border-collapse:collapse;width:100%;font-size:15.5px;background:var(--card)}
 th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+/* Comparison table: coloured title row, then rows alternating white and light grey. */
+table.compare th{background:var(--accent);color:#fff;border-color:var(--accent)}
+table.compare tbody tr:nth-child(odd) td{background:#fff}
+table.compare tbody tr:nth-child(even) td{background:#EEF1F4}
+@media (prefers-color-scheme:dark){table.compare th{background:#2F6F9F;color:#fff;border-color:#2F6F9F}table.compare tbody tr:nth-child(odd) td{background:#1A2633}table.compare tbody tr:nth-child(even) td{background:#223245}}
 footer{border-top:1px solid var(--border);color:var(--muted);font-size:14px}
 footer div{max-width:880px;margin:0 auto;padding:18px 16px;display:flex;gap:16px;flex-wrap:wrap}
 footer .sp{margin-right:auto}
