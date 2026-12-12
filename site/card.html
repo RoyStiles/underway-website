@@ -154,6 +154,14 @@ a.card.app:hover{border-color:var(--accent)}
 .app .go{margin-left:auto;color:var(--accent)}
 .apps .stores{gap:10px;margin:0 0 22px}
 .apps .store{flex:1 1 0;min-width:0;padding:8px 12px}.apps .store .big{font-size:19px}
+/* Intro video on the card page: a tall (9:16) picture with a play button, swapped for the YouTube player when tapped. */
+.intro{text-align:center;margin-top:22px}
+.intro h2{margin:0 0 12px}
+.video{display:block;position:relative;width:100%;max-width:280px;aspect-ratio:9/16;margin:0 auto;border:1px solid var(--border);border-radius:18px;overflow:hidden;background:#000}
+.video img{width:100%;height:100%;object-fit:cover;display:block;opacity:.8}
+.video .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:rgba(10,20,30,.75);display:flex;align-items:center;justify-content:center}
+.video .play svg{width:34px;height:34px;fill:#fff}
+.video .label{position:absolute;left:0;right:0;bottom:0;padding:14px;color:#fff;font-weight:700;background:rgba(10,20,30,.65)}
 main{max-width:880px;margin:0 auto;padding:28px 16px 48px}
 h1{font-size:36px;line-height:1.15;margin:0 0 12px}
 h2{font-size:22px;margin:32px 0 8px}
@@ -277,6 +285,34 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
     <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
   </a>
 </section>
+
+<!-- SlipMate intro video. Nothing loads from YouTube until the visitor taps play (see "This website" in the Privacy Policy).
+     Without JavaScript the tap simply opens the video on YouTube. -->
+<section class="intro" aria-label="SlipMate intro video">
+  <h2>See SlipMate in action</h2>
+  <a class="video" id="intro-video" href="https://www.youtube.com/shorts/rgo5G5LzFh8" rel="noopener" target="_blank">
+    <img src="boat-bow.webp" alt="" loading="lazy">
+    <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+    <span class="label">Watch the SlipMate intro</span>
+  </a>
+  <p class="muted small">Plays from YouTube. <a href="privacy.html#this-website">Privacy</a></p>
+</section>
+<script>
+(function () {
+  var link = document.getElementById('intro-video');
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.className = 'video';
+    f.src = 'https://www.youtube-nocookie.com/embed/rgo5G5LzFh8?autoplay=1&playsinline=1&rel=0';
+    f.title = 'SlipMate intro video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    link.replaceWith(f);
+    f.focus();
+  });
+})();
+</script>
 
 </main>
 <footer><div>

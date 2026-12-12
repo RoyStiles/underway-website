@@ -33,3 +33,31 @@
     <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
   </a>
 </section>
+
+<!-- SlipMate intro video. Nothing loads from YouTube until the visitor taps play (see "This website" in the Privacy Policy).
+     Without JavaScript the tap simply opens the video on YouTube. -->
+<section class="intro" aria-label="SlipMate intro video">
+  <h2>See SlipMate in action</h2>
+  <a class="video" id="intro-video" href="https://www.youtube.com/shorts/rgo5G5LzFh8" rel="noopener" target="_blank">
+    <img src="boat-bow.webp" alt="" loading="lazy">
+    <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+    <span class="label">Watch the SlipMate intro</span>
+  </a>
+  <p class="muted small">Plays from YouTube. <a href="privacy.html#this-website">Privacy</a></p>
+</section>
+<script>
+(function () {
+  var link = document.getElementById('intro-video');
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.className = 'video';
+    f.src = 'https://www.youtube-nocookie.com/embed/rgo5G5LzFh8?autoplay=1&playsinline=1&rel=0';
+    f.title = 'SlipMate intro video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    link.replaceWith(f);
+    f.focus();
+  });
+})();
+</script>

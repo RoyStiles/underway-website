@@ -92,8 +92,9 @@ const tokens = {
     ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${cfg.cloudflareAnalyticsToken}"}'></script>`
     : '',
   websitePrivacy: cfg.cloudflareAnalyticsToken
-    ? `<h2>This website</h2>
-<p>This website (underwayapps.com) uses Cloudflare Web Analytics to count visits, such as which pages are viewed and how quickly they load. It doesn’t use cookies, doesn’t store anything on your device, and doesn’t follow you to other websites. Cloudflare receives the basic information any website gets when you visit, such as your IP address, browser type and the page that linked you here; we see only totals. The SlipMate app doesn’t use Cloudflare.</p>`
+    ? `<h2 id="this-website">This website</h2>
+<p>This website (underwayapps.com) uses Cloudflare Web Analytics to count visits, such as which pages are viewed and how quickly they load. It doesn’t use cookies, doesn’t store anything on your device, and doesn’t follow you to other websites. Cloudflare receives the basic information any website gets when you visit, such as your IP address, browser type and the page that linked you here; we see only totals. The SlipMate app doesn’t use Cloudflare.</p>
+<p>Our contact card page (underwayapps.com/card) has a video that plays from YouTube. Nothing is loaded from YouTube until you tap play. If you do, Google (which owns YouTube) receives information such as your IP address and browser type, and may store information on your device, under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>`
     : '',
 };
 // ---- Screenshot slots: {{shot:tour-home|Caption}} in a page ----
