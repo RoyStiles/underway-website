@@ -122,6 +122,8 @@ header :focus-visible{outline-color:#fff}
 .article [id]{scroll-margin-top:12px}
 .article ul>li,.article ol>li{margin:4px 0}
 .article table{margin:10px 0}
+/* A wide table scrolls sideways on its own, so the page itself stays the width of the phone. */
+.tablewrap{overflow-x:auto}
 .article .crumbs{font-size:15px;margin:0 0 6px}
 .article .cta{margin:34px 0 16px;border-left:4px solid var(--accent)}
 .article .cta h2{margin:0 0 6px;font-size:20px}.article .cta p{color:var(--text);font-size:17px}
@@ -232,6 +234,7 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
       <a href="tour.html">Tour the App</a>
       <a href="user-guides.html">User Guides</a>
       <a href="boating-guides.html">Boating Guides</a>
+      <a href="boat-management-apps-compared.html">Compare Apps</a>
       <a href="support.html">Support</a>
       <a href="radiomate.html">RadioMate</a>
       <span class="sep" aria-hidden="true"></span>
@@ -256,6 +259,7 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
 </ul>
 <h2>Side by side</h2>
 <p>“Not stated” means the app’s listing or pricing page doesn’t mention it. It may still exist.</p>
+<div class="tablewrap">
 <table>
 <thead>
 <tr>
@@ -388,6 +392,7 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
 </tr>
 </tbody>
 </table>
+</div>
 <h2>Where another app is the better choice</h2>
 <ul>
 <li><strong>Several people keep the records.</strong> YachtWave and Bosun’s Mate both let crew or a co-owner share the boat. SlipMate doesn’t yet.</li>
