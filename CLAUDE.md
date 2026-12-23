@@ -10,6 +10,8 @@ Read `README.md` for how to edit and rebuild.
 - Name: **SlipMate** (one word, always).
 - Tagline: **Your boat. Always ready. Wherever you are.**
 - Description: **Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.**
+- Home page headline (owner's words): **The boat maintenance and records app for active owners who want to stay ready, not get ready.** Homepage tab and search title: **SlipMate: Boat Maintenance App. Your boat. Always ready.**
+- Prices live in `config.json` (`priceAnnual`, `priceMonthly`); pages use `{{priceAnnual}}`, `{{priceMonthly}}`, `{{priceLine}}` and `{{savingNote}}`.
 - Used on the home page, the browser-tab title and the search description (`build.mjs`). Do not invent new taglines; ask me first.
 
 ## Change history (GitHub issues)

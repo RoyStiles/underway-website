@@ -2,8 +2,10 @@
 {{authLanding}}
 <div class="banner"><img src="boat-bow.webp" alt="A motor yacht at anchor on calm blue water" width="1536" height="1024">
 <div class="banner-card">
+<h1 class="headline">The boat maintenance and records app for active owners who want to stay ready, not get ready.</h1>
 <p class="tagline">Your boat. Always ready. Wherever you are.</p>
 <p class="lead">Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.</p>
+<p class="price">{{priceLine}}</p>
 <div class="card ready" role="img" aria-label="Boat Readiness: Ready. Service all clear, Safety all clear, Parts all stocked, Docs all current.">
   <div class="top center"><span></span><strong>Boat Readiness</strong><span class="pill">Ready</span></div>
   <div class="parts">
@@ -17,10 +19,17 @@
 </div>
 <section class="hero">
   <img class="icon" src="icon.png" alt="SlipMate app icon">
-  <h1 class="wordmark">SlipMate</h1>
+  <p class="wordmark">SlipMate</p>
   <div class="stores">{{appleBadge}}{{googleBadge}}</div>
+  <p class="price">{{priceLine}} <a href="tour.html#pricing">Pricing</a></p>
   <div class="qrs">{{appleQr}}{{googleQr}}</div>
   <p class="muted">On your phone? Tap a button above. On a computer? Scan a code with your phone’s camera.</p>
+</section>
+
+<section class="shots" aria-label="App screenshots" tabindex="0">
+  {{shot:tour-home|The Home screen: Boat Readiness, what needs attention, the next float plan and engine hours}}
+  {{shot:tour-hours|Updating engine hours, with a separate reading for the port engine, starboard engine and generator}}
+  {{shot:tour-maintenance|The maintenance schedule, sorted by what is due, by date or engine hours}}
 </section>
 
 <div class="grid">

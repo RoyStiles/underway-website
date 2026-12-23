@@ -46,7 +46,15 @@ const socials = [
   { name: 'YouTube', url: cfg.youtubeUrl, icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z" class="fill"/></svg>' },
 ].filter((s) => s.url);
 const socialAttrs = (s) => `href="${s.url.replace(/&/g, '&amp;')}" rel="me noopener" target="_blank"`;
+// Prices live in config.json; the yearly saving is worked out here so it can never disagree with them.
+const annual = Number(cfg.priceAnnual), monthly = Number(cfg.priceMonthly);
+const monthlyForYear = (monthly * 12).toFixed(2);
+const savingPct = Math.round((1 - annual / (monthly * 12)) * 100);
+const priceLine = `$${cfg.priceAnnual} a year or $${cfg.priceMonthly} a month after a 30-day free trial. Up to two boats, every feature included.`;
+const savingNote = `Pay yearly and save ${savingPct}%: $${cfg.priceAnnual} instead of $${monthlyForYear}, about $${Math.round(annual / 12)} a month. Less than a yard would charge to change one impeller.`;
 const tokens = {
+  priceLine,
+  savingNote,
   ...cfg,
   socialLinks: socials.length
     ? `<span class="social">${socials.map((s) => `<a ${socialAttrs(s)} aria-label="SlipMate on ${s.name}" title="${s.name}">${s.icon}</a>`).join('')}</span>`
@@ -125,6 +133,10 @@ const appData = {
   name: 'SlipMate',
   description: 'Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.',
   applicationCategory: 'LifestyleApplication',
+  offers: [
+    { '@type': 'Offer', name: 'Yearly subscription', price: cfg.priceAnnual, priceCurrency: 'USD', priceSpecification: { '@type': 'UnitPriceSpecification', price: cfg.priceAnnual, priceCurrency: 'USD', billingDuration: 'P1Y' } },
+    { '@type': 'Offer', name: 'Monthly subscription', price: cfg.priceMonthly, priceCurrency: 'USD', priceSpecification: { '@type': 'UnitPriceSpecification', price: cfg.priceMonthly, priceCurrency: 'USD', billingDuration: 'P1M' } },
+  ],
   operatingSystem: 'iOS, Android',
   url: `${site}/`,
   image: `${site}/icon.png`,
@@ -156,7 +168,7 @@ for (const f of fs.readdirSync(pagesDir)) {
       return data ? `<script type="application/ld+json">${JSON.stringify(data)}</script>` : '';
     })
     // Pages for another app (<!-- brand: RadioMate -->) end their tab title with that app's name instead of SlipMate.
-    .replaceAll('{{pageTitle}}', meta.title ? `${meta.title} · ${meta.brand ?? 'SlipMate'}` : 'SlipMate: Your boat. Always ready. Wherever you are.')
+    .replaceAll('{{pageTitle}}', meta.title ? `${meta.title} · ${meta.brand ?? 'SlipMate'}` : 'SlipMate: Boat Maintenance App. Your boat. Always ready.')
     .replaceAll('{{pageDescription}}', meta.description ?? 'Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.')
     .replace('{{bodyClass}}', meta.body ?? '')
     .replace('{{content}}', () => shots(body));
@@ -168,6 +180,31 @@ fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitem
 sitemapUrls.sort((a, b) => (a === `${site}/` ? -1 : b === `${site}/` ? 1 : a.localeCompare(b)));
 fs.writeFileSync(path.join(out, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+// A short plain-text guide for AI assistants, rebuilt with the site so the price and links stay current.
+const llmsPages = [
+  ['Tour the App', 'tour.html', 'what each part of SlipMate does, and pricing'],
+  ['How SlipMate compares', 'boat-management-apps-compared.html', 'comparison with other boat management apps'],
+  ['Boating Guides', 'boating-guides.html', 'guides for boat owners'],
+  ['About', 'about.html', 'who makes SlipMate and why'],
+  ['Support', 'support.html', 'help and contact'],
+].filter(([, file]) => fs.existsSync(path.join(pagesDir, file)));
+fs.writeFileSync(path.join(out, 'llms.txt'), [
+  '# SlipMate',
+  '',
+  '> Your boat. Always ready. Wherever you are.',
+  '',
+  `SlipMate is a boat maintenance and records app for iPhone and Android, made by ${cfg.ownerName}. ${appData.description}`,
+  '',
+  `Price (US): ${priceLine}`,
+  '',
+  '## Current pages',
+  '',
+  ...llmsPages.map(([name, file, what]) => `- [${name}](${site}/${file}): ${what}`),
+  '',
+  `Updated ${new Date().toISOString().slice(0, 10)}.`,
+  '',
+].join('\n'));
+
 const leftover = [...fs.readdirSync(out)].filter((f) => f.endsWith('.html'))
   .flatMap((f) => (fs.readFileSync(path.join(out, f), 'utf8').match(/\{\{\w+\}\}/g) ?? []).map((t) => `${f}: ${t}`));
 if (leftover.length) warn.push(`Unfilled tokens: ${leftover.join(', ')}`);

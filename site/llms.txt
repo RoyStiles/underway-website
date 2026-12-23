@@ -1,0 +1,16 @@
+# SlipMate
+
+> Your boat. Always ready. Wherever you are.
+
+SlipMate is a boat maintenance and records app for iPhone and Android, made by UnderwayApps LLC. Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.
+
+Price (US): $59.99 a year or $7.99 a month after a 30-day free trial. Up to two boats, every feature included.
+
+## Current pages
+
+- [Tour the App](https://underwayapps.com/tour.html): what each part of SlipMate does, and pricing
+- [How SlipMate compares](https://underwayapps.com/boat-management-apps-compared.html): comparison with other boat management apps
+- [Boating Guides](https://underwayapps.com/boating-guides.html): guides for boat owners
+- [Support](https://underwayapps.com/support.html): help and contact
+
+Updated 2026-12-23.

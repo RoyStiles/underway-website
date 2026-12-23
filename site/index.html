@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SlipMate: Your boat. Always ready. Wherever you are.</title>
+<title>SlipMate: Boat Maintenance App. Your boat. Always ready.</title>
 <meta name="description" content="Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.">
 <link rel="canonical" href="https://underwayapps.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SlipMate">
 <meta property="og:url" content="https://underwayapps.com/">
-<meta property="og:title" content="SlipMate: Your boat. Always ready. Wherever you are.">
+<meta property="og:title" content="SlipMate: Boat Maintenance App. Your boat. Always ready.">
 <meta property="og:description" content="Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.">
 <meta property="og:image" content="https://underwayapps.com/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="SlipMate: Your boat. Always ready. Wherever you are.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SlipMate: Your boat. Always ready. Wherever you are.">
+<meta name="twitter:title" content="SlipMate: Boat Maintenance App. Your boat. Always ready.">
 <meta name="twitter:description" content="Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.">
 <meta name="twitter:image" content="https://underwayapps.com/share.png">
 <meta name="twitter:image:alt" content="SlipMate: Your boat. Always ready. Wherever you are.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SlipMate","description":"Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","url":"https://underwayapps.com/","image":"https://underwayapps.com/icon.png","screenshot":"https://underwayapps.com/screenshots/tour-home.png","publisher":{"@type":"Organization","name":"UnderwayApps LLC","url":"https://underwayapps.com/","email":"Support@UnderwayApps.com","sameAs":["https://www.instagram.com/underwayapps/","https://www.facebook.com/profile.php?id=61596876204786","https://www.youtube.com/@UnderwayApps"]},"downloadUrl":["https://apps.apple.com/app/id6840440616","https://play.google.com/store/apps/details?id=com.underwayapps.slipmate"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SlipMate","description":"Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.","applicationCategory":"LifestyleApplication","offers":[{"@type":"Offer","name":"Yearly subscription","price":"59.99","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"59.99","priceCurrency":"USD","billingDuration":"P1Y"}},{"@type":"Offer","name":"Monthly subscription","price":"7.99","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"7.99","priceCurrency":"USD","billingDuration":"P1M"}}],"operatingSystem":"iOS, Android","url":"https://underwayapps.com/","image":"https://underwayapps.com/icon.png","screenshot":"https://underwayapps.com/screenshots/tour-home.png","publisher":{"@type":"Organization","name":"UnderwayApps LLC","url":"https://underwayapps.com/","email":"Support@UnderwayApps.com","sameAs":["https://www.instagram.com/underwayapps/","https://www.facebook.com/profile.php?id=61596876204786","https://www.youtube.com/@UnderwayApps"]},"downloadUrl":["https://apps.apple.com/app/id6840440616","https://play.google.com/store/apps/details?id=com.underwayapps.slipmate"]}</script>
 <link rel="icon" href="icon.png">
 <link rel="preload" href="fonts/Knewave_400Regular.ttf" as="font" type="font/ttf" crossorigin>
 <style>
@@ -97,7 +97,7 @@ header :focus-visible{outline-color:#fff}
 .tour-sec .shot{margin:0 auto;width:100%}
 @media (max-width:720px){.tour-sec{grid-template-columns:1fr;gap:8px}.tour-sec.flip>div{order:0}.tour-sec .shot{max-width:260px}}
 .pricing{margin:44px 0;padding-top:28px;border-top:1px solid var(--border)}
-.pricing .card{max-width:560px}.pricing .card ul{margin:8px 0;padding-left:22px}.pricing .card li{color:var(--text)}
+.pricing .card p+p{margin-top:8px}.pricing .card{max-width:560px}.pricing .card ul{margin:8px 0;padding-left:22px}.pricing .card li{color:var(--text)}
 .tour-end{margin-top:40px;padding-top:28px;border-top:1px solid var(--border)}
 /* User Guides */
 .toc{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 18px;margin:16px 0 8px}
@@ -173,10 +173,12 @@ p,li{color:var(--text)}
 .hero .icon{margin-top:-56px;position:relative;border:4px solid var(--bg)}
 /* The tagline, description and Boat Readiness card sit on the photo, centered between the title bar and the top of the app icon (which overlaps the photo by 56px). The photo grows to fit them. */
 .banner-card{position:relative;z-index:2;min-height:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:28px 16px 84px;text-align:center}
-.banner .tagline{margin:0;max-width:620px;color:#fff;font-size:30px;font-weight:700;line-height:1.2;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.banner .headline{margin:0;text-wrap:balance;max-width:640px;color:#fff;font-size:30px;font-weight:700;line-height:1.2;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.banner .price{margin:0 0 6px;text-wrap:balance;max-width:560px;color:#fff;font-size:16px;font-weight:600;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.75)}
+.banner .tagline{margin:0;text-wrap:balance;max-width:620px;color:#fff;font-size:22px;font-weight:700;line-height:1.2;text-shadow:0 2px 12px rgba(0,0,0,.65)}
 .banner .lead{margin:0 0 6px;max-width:560px;color:#fff;font-size:19px;font-weight:600;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.75)}
 .banner .ready{width:100%;max-width:560px;text-align:left;box-shadow:0 8px 28px rgba(0,0,0,.3)}
-@media (max-width:600px){.banner .tagline{font-size:25px}.banner .lead{font-size:17px}}
+@media (max-width:600px){.banner .headline{font-size:24px}.banner .tagline{font-size:19px}.banner .lead{font-size:17px}.banner .price{font-size:15px}}
 .feature{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:center;margin:36px 0}
 .feature img{width:100%;height:auto;border-radius:14px;border:1px solid var(--border);display:block}
 .feature h2{margin-top:0}
@@ -184,6 +186,12 @@ p,li{color:var(--text)}
 .hero img.icon{width:112px;height:112px;border-radius:26px;box-shadow:0 6px 20px rgba(0,0,0,.2)}
 .hero p.tagline{font-size:26px;font-weight:700;line-height:1.25;max-width:560px;margin:4px auto 10px}
 .hero p.lead{font-size:20px;color:var(--muted);max-width:560px;margin:0 auto 20px}
+.hero .wordmark{font-size:36px;line-height:1.15;margin:0 0 12px}
+.hero p.price{max-width:560px;margin:0 auto;font-size:16px;font-weight:600}
+/* App screenshots on the home page: three across, side-swipe on a phone. */
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:12px 0 28px;align-items:start}
+.shots .shot{width:100%;max-width:260px;margin:0 auto}
+@media (max-width:600px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px}.shots .shot{flex:0 0 72%;margin:0;scroll-snap-align:center}}
 .stores{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:16px 0}
 .store{display:inline-flex;flex-direction:column;background:#111;color:#fff;text-decoration:none;border:1px solid #444;border-radius:12px;padding:8px 22px;min-width:190px;text-align:left}
 .store .small{font-size:12px;opacity:.85}.store .big{font-size:22px;font-weight:700;line-height:1.2}
@@ -245,6 +253,7 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
     <nav id="site-menu" aria-label="Site">
       <a href="index.html">Home</a>
       <a href="tour.html">Tour the App</a>
+      <a href="tour.html#pricing">Pricing</a>
       <a href="user-guides.html">User Guides</a>
       <a href="boating-guides.html">Boating Guides</a>
       <a href="boat-management-apps-compared.html">Compare Apps</a>
@@ -274,8 +283,10 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
 </script>
 <div class="banner"><img src="boat-bow.webp" alt="A motor yacht at anchor on calm blue water" width="1536" height="1024">
 <div class="banner-card">
+<h1 class="headline">The boat maintenance and records app for active owners who want to stay ready, not get ready.</h1>
 <p class="tagline">Your boat. Always ready. Wherever you are.</p>
 <p class="lead">Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.</p>
+<p class="price">$59.99 a year or $7.99 a month after a 30-day free trial. Up to two boats, every feature included.</p>
 <div class="card ready" role="img" aria-label="Boat Readiness: Ready. Service all clear, Safety all clear, Parts all stocked, Docs all current.">
   <div class="top center"><span></span><strong>Boat Readiness</strong><span class="pill">Ready</span></div>
   <div class="parts">
@@ -289,10 +300,17 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
 </div>
 <section class="hero">
   <img class="icon" src="icon.png" alt="SlipMate app icon">
-  <h1 class="wordmark">SlipMate</h1>
+  <p class="wordmark">SlipMate</p>
   <div class="stores"><a class="store" href="app-store.html"><span class="small">Download on the</span><span class="big">App Store</span></a><a class="store" href="google-play.html"><span class="small">Get it on</span><span class="big">Google Play</span></a></div>
+  <p class="price">$59.99 a year or $7.99 a month after a 30-day free trial. Up to two boats, every feature included. <a href="tour.html#pricing">Pricing</a></p>
   <div class="qrs"><figure class="qr"><img src="qr/apple.svg" alt="QR code for the App Store" width="160" height="160"><figcaption>Scan for the App Store</figcaption></figure><figure class="qr"><img src="qr/google.svg" alt="QR code for Google Play" width="160" height="160"><figcaption>Scan for Google Play</figcaption></figure></div>
   <p class="muted">On your phone? Tap a button above. On a computer? Scan a code with your phone’s camera.</p>
+</section>
+
+<section class="shots" aria-label="App screenshots" tabindex="0">
+  <figure class="shot"><img src="screenshots/tour-home.png" alt="The Home screen: Boat Readiness, what needs attention, the next float plan and engine hours" loading="lazy"><figcaption>The Home screen: Boat Readiness, what needs attention, the next float plan and engine hours</figcaption></figure>
+  <figure class="shot"><img src="screenshots/tour-hours.png" alt="Updating engine hours, with a separate reading for the port engine, starboard engine and generator" loading="lazy"><figcaption>Updating engine hours, with a separate reading for the port engine, starboard engine and generator</figcaption></figure>
+  <figure class="shot"><img src="screenshots/tour-maintenance.png" alt="The maintenance schedule, sorted by what is due, by date or engine hours" loading="lazy"><figcaption>The maintenance schedule, sorted by what is due, by date or engine hours</figcaption></figure>
 </section>
 
 <div class="grid">
@@ -335,7 +353,7 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
 </main>
 <footer><div>
   <span class="sp">© 2026 UnderwayApps LLC</span>
-  <a href="tour.html">Tour the App</a><a href="user-guides.html">User Guides</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account.html">Delete account</a><a href="support.html">Support</a><a href="radiomate.html">RadioMate</a><span class="social"><a href="https://www.instagram.com/underwayapps/" rel="me noopener" target="_blank" aria-label="SlipMate on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="dot"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596876204786" rel="me noopener" target="_blank" aria-label="SlipMate on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.5h2.5V21h3.6v-6.5h2.4l.5-3.5h-2.9V9.2c0-.4.3-.7.7-.7z" class="fill"/></svg></a><a href="https://www.youtube.com/@UnderwayApps" rel="me noopener" target="_blank" aria-label="SlipMate on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z" class="fill"/></svg></a></span>
+  <a href="tour.html">Tour the App</a><a href="tour.html#pricing">Pricing</a><a href="user-guides.html">User Guides</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account.html">Delete account</a><a href="support.html">Support</a><a href="radiomate.html">RadioMate</a><span class="social"><a href="https://www.instagram.com/underwayapps/" rel="me noopener" target="_blank" aria-label="SlipMate on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="dot"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596876204786" rel="me noopener" target="_blank" aria-label="SlipMate on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.5h2.5V21h3.6v-6.5h2.4l.5-3.5h-2.9V9.2c0-.4.3-.7.7-.7z" class="fill"/></svg></a><a href="https://www.youtube.com/@UnderwayApps" rel="me noopener" target="_blank" aria-label="SlipMate on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z" class="fill"/></svg></a></span>
 </div></footer>
 <script>
 /* Site menu: the button opens and closes it; Escape, a click outside, tabbing away or picking a link closes it. The page you are on is marked. */
@@ -352,6 +370,7 @@ footer .social svg .dot,footer .social svg .fill{fill:currentColor;stroke:none}
     else if (focusButton) btn.focus();
   }
   btn.addEventListener('click', function () { setOpen(btn.getAttribute('aria-expanded') !== 'true'); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('open')) setOpen(false, true); });
   document.addEventListener('click', function (e) { if (menu.classList.contains('open') && !menu.contains(e.target) && !btn.contains(e.target)) setOpen(false); });
   menu.addEventListener('focusout', function (e) { if (e.relatedTarget && !menu.contains(e.relatedTarget) && e.relatedTarget !== btn) setOpen(false); });
