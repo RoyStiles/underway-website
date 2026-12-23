@@ -11,6 +11,7 @@ Price (US): $59.99 a year or $7.99 a month after a 30-day free trial. Up to two 
 - [Tour the App](https://underwayapps.com/tour.html): what each part of SlipMate does, and pricing
 - [How SlipMate compares](https://underwayapps.com/boat-management-apps-compared.html): comparison with other boat management apps
 - [Boating Guides](https://underwayapps.com/boating-guides.html): guides for boat owners
+- [About](https://underwayapps.com/about.html): who makes SlipMate and why
 - [Support](https://underwayapps.com/support.html): help and contact
 
 Updated 2026-12-23.
