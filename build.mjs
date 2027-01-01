@@ -159,7 +159,7 @@ const structured = {
 };
 // Which app a page belongs to (<!-- app: slipmate --> at the top of the page). It sets the tab icon, the end of the tab title,
 // the picture shown when the link is shared, and the second menu row. A page with no "app" line is an Underway Apps page.
-const company = { name: 'Underway Apps', icon: '/brand/underway-icon.png', share: 'share-underway.png', alt: 'Underway Apps: One boat. Three apps.' };
+const company = { name: 'Underway Apps', icon: '/brand/underway-icon.png', share: 'share-underway.png', alt: 'Underway Apps: Your boat. Three apps.' };
 const apps = {
   slipmate: { name: 'SlipMate', icon: '/brand/slipmate-icon.webp', share: 'share.png', alt: 'SlipMate: Your boat. Always ready. Wherever you are.', home: '/slipmate/',
     nav: [['Overview', '/slipmate/'], ['Tour the App', '/slipmate/tour'], ['Pricing', '/slipmate/tour#pricing'], ['User Guides', '/slipmate/user-guides'], ['Compare Apps', '/slipmate/boat-management-apps-compared']] },
@@ -236,7 +236,7 @@ fs.writeFileSync(path.join(out, 'sitemap.xml'),
 // A short plain-text guide for AI assistants, rebuilt with the site so the price and links stay current.
 fs.writeFileSync(path.join(out, 'llms.txt'), `# Underway Apps
 
-> One boat. Three apps.
+> Your boat. Three apps.
 
 Underway Apps (${cfg.ownerName}) makes three boating apps for iPhone and Android. All three work with no signal.
 

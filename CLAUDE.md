@@ -19,7 +19,7 @@ Modern classic (owner's words): navy and white with a light touch of the logo's 
 
 ## Brand copy (use these exact words everywhere)
 
-- Company: **Underway Apps** as the brand, as in the logo. **UnderwayApps LLC** in legal text and the copyright line. Moniker: **One boat. Three apps.**
+- Company: **Underway Apps** as the brand, as in the logo. **UnderwayApps LLC** in legal text and the copyright line. Moniker: **Your boat. Three apps.**
 - RadioMate: **Radio confidence for any crew**
 - FloatMate: **Share the plan. Keep the log.** Description: **Float plans, your trip log and your places, even with no signal.**
 
