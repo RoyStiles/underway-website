@@ -1,17 +1,21 @@
-# SlipMate
+# Underway Apps
 
-> Your boat. Always ready. Wherever you are.
+> One boat. Three apps.
 
-SlipMate is a boat maintenance and records app for iPhone and Android, made by UnderwayApps LLC. Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.
+Underway Apps (UnderwayApps LLC) makes three boating apps for iPhone and Android. All three work with no signal.
 
-Price (US): $59.99 a year or $7.99 a month after a 30-day free trial. Up to two boats, every feature included.
+## Apps
 
-## Current pages
+- [RadioMate](https://underwayapps.com/radiomate.html): shows the exact words to say on a VHF radio, filled in with your boat's details. Free, no account.
+- [SlipMate](https://underwayapps.com/slipmate/): Service, parts, safety gear, fuel, trips and documents in one place, even with no signal. Price (US): $59.99 a year or $7.99 a month after a 30-day free trial. Up to two boats, every feature included.
+- [FloatMate](https://underwayapps.com/floatmate): float plans, trip log and places. Price (US): $9.99 a year, first month free. Coming soon.
 
-- [Tour the App](https://underwayapps.com/tour.html): what each part of SlipMate does, and pricing
-- [How SlipMate compares](https://underwayapps.com/boat-management-apps-compared.html): comparison with other boat management apps
+## Other pages
+
+- [Tour SlipMate](https://underwayapps.com/slipmate/tour): what each part of SlipMate does, and pricing
+- [How SlipMate compares](https://underwayapps.com/slipmate/boat-management-apps-compared): comparison with other boat management apps
 - [Boating Guides](https://underwayapps.com/boating-guides.html): guides for boat owners
-- [About](https://underwayapps.com/about.html): who makes SlipMate and why
+- [About](https://underwayapps.com/about.html): who makes the apps and why
 - [Support](https://underwayapps.com/support.html): help and contact
 
 Updated 2027-01-01.

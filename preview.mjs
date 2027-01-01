@@ -19,7 +19,10 @@ const types = {
 
 http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  if (p === '/') p = '/index.html';
+  // Like GitHub Pages: /slipmate goes to /slipmate/, which shows that folder's index.html.
+  const dir = path.join(root, path.normalize(p));
+  if (!p.endsWith('/') && dir.startsWith(root) && fs.existsSync(dir) && fs.statSync(dir).isDirectory()) { res.writeHead(301, { Location: `${p}/` }); res.end(); return; }
+  if (p.endsWith('/')) p += 'index.html';
   if (!path.extname(p)) p += '.html'; // so /get and /privacy work like they will on the host
   const file = path.join(root, path.normalize(p));
   if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
@@ -27,4 +30,4 @@ http.createServer((req, res) => {
   }
   res.writeHead(200, { 'Content-Type': types[path.extname(file)] ?? 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
-}).listen(port, () => console.log(`\nSlipMate site preview: http://localhost:${port}\nPress Ctrl+C to stop.`));
+}).listen(port, () => console.log(`\nUnderway Apps site preview: http://localhost:${port}\nPress Ctrl+C to stop.`));

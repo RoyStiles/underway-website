@@ -1,18 +1,36 @@
-# SlipMate website: project brief for Claude
+# Underway Apps website: project brief for Claude
 
-Public website for the SlipMate app, live at https://underwayapps.com (GitHub Pages, repo `RoyStiles/underway-website`, branch `main`).
+Public website for Underway Apps and its three apps (RadioMate, SlipMate, FloatMate), live at https://underwayapps.com (GitHub Pages, repo `RoyStiles/underway-website`, branch `main`).
 It holds the home page, Privacy Policy, Terms, Support, Delete account and `/get`, which are the links the App Store and Google Play ask for.
 The app itself lives in a separate, private repo (`RoyStiles/slip-mate`). Nothing from the app goes in here.
 Read `README.md` for how to edit and rebuild.
 
+## Page map
+
+- `/` is Underway Apps, the company home page. `/radiomate`, `/slipmate/` and `/floatmate` are the apps' own pages, in that order in the menu and footer (owner's choice: RadioMate first, because it is free and about safety). The three cards on the home page go RadioMate, FloatMate, SlipMate (also the owner's choice).
+- SlipMate's other pages are in `pages/slipmate/` (tour and pricing, user guides, app comparison). Boating Guides, About, Support and the legal pages belong to the whole company.
+- `<!-- app: slipmate -->` (or `radiomate`, `floatmate`) at the top of a page sets its tab icon, title ending, share picture and second menu row. No such line means an Underway Apps page.
+- **Never let an old address die.** When a page moves, add it to `moved` in `build.mjs`, which writes a forwarding page, and to the list in `check-links.mjs`.
+- `{{authLanding}}` and `{{trySlipmate}}` stay at the top of `pages/index.html`: account emails and RadioMate's SlipMate link both open the home page.
+
+## Look
+
+Modern classic (owner's words): navy and white with a light touch of the logo's blue, generous white space, soft shadows, little motion. Colors are the variables at the top of `pages/_layout.html`.
+
 ## Brand copy (use these exact words everywhere)
+
+- Company: **Underway Apps** as the brand, as in the logo. **UnderwayApps LLC** in legal text and the copyright line. Moniker: **One boat. Three apps.**
+- RadioMate: **Radio confidence for any crew**
+- FloatMate: **Share the plan. Keep the log.** Description: **Float plans, your trip log and your places, even with no signal.**
+
+### SlipMate
 
 - Name: **SlipMate** (one word, always).
 - Tagline: **Your boat. Always ready. Wherever you are.**
 - Description: **Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.**
-- Home page headline (owner's words): **The boat maintenance and records app for active owners who want to stay ready, not get ready.** Homepage tab and search title: **SlipMate: Boat Maintenance App. Your boat. Always ready.**
+- SlipMate page headline (owner's words): **The boat maintenance and records app for active owners who want to stay ready, not get ready.** Its tab and search title: **SlipMate: Boat Maintenance App. Your boat. Always ready.**
 - Prices live in `config.json` (`priceAnnual`, `priceMonthly`); pages use `{{priceAnnual}}`, `{{priceMonthly}}`, `{{priceLine}}` and `{{savingNote}}`.
-- Used on the home page, the browser-tab title and the search description (`build.mjs`). Do not invent new taglines; ask me first.
+- Used on the SlipMate page, its browser-tab title and the search description (`build.mjs`). Do not invent new taglines; ask me first.
 
 ## Change history (GitHub issues)
 
@@ -32,9 +50,9 @@ GitHub issues are the full written history of changes to the website, same as in
 ## Rules that always apply
 
 1. **This repo is public.** Anyone can read every file and every old commit. Never commit `.env`, keys, tokens, personal details, or draft text I would not want public.
-2. **Edit `pages/` and `config.json`, never `site/` by hand.** `site/` is generated. After any edit run `npm run build` and commit `site/` together with the source. `site/` is exactly what goes live.
+2. **Edit `pages/` and `config.json`, never `site/` by hand.** `site/` is generated. After any edit run `npm run build` and run `npm run check` (every link and old address), and commit `site/` together with the source. `site/` is exactly what goes live.
 3. **Pushing to `main` publishes the site** within a minute or two (`.github/workflows/pages.yml`). Treat every push as publishing. After a push, check the run succeeded (`gh run list`) and that the live page loads.
-4. **A blank store link in `config.json` means "Coming soon".** `appStoreUrl` and `playStoreUrl` stay blank until the app is actually live in that store. Do not add a store link or QR code early. The real Google Play link is noted in `README.md`.
+4. **A blank store link in `config.json` means "Coming soon".** Each app has its own pair (FloatMate's are `floatmateAppStoreUrl` and `floatmatePlayStoreUrl`), which stay blank until the app is actually live in that store. Do not add a store link or QR code early. The real Google Play link is noted in `README.md`.
 5. **The store-facing pages must stay online and reachable with no login:** `/privacy.html`, `/support.html`, `/delete-account.html`, `/terms.html`. Never rename or remove them, because the store listings point at them.
 6. **Legal text must match reality.** Any change to `privacy.html` or `terms.html` must still match the Apple privacy labels and the Google Data safety form. Flag it to me instead of quietly rewording. Do not track or remind me about lawyer review.
 7. **Domain:** `underwayapps.com` is set in GitHub Pages and in `siteUrl` in `config.json`. DNS is at Squarespace (leave the Google email records alone: Support@UnderwayApps.com depends on them). Do not change the domain or DNS without asking me.
