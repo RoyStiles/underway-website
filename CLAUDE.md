@@ -8,6 +8,7 @@ Read `README.md` for how to edit and rebuild.
 ## Page map
 
 - `/` is Underway Apps, the company home page. `/radiomate`, `/slipmate/` and `/floatmate` are the apps' own pages, in that order in the menu and footer (owner's choice: RadioMate first, because it is free and about safety). The three cards on the home page go RadioMate, FloatMate, SlipMate (also the owner's choice).
+- The three app pages share one format: icon, name, tagline, one-line description, store buttons, price, then details. Only the home page has a big hero.
 - SlipMate's other pages are in `pages/slipmate/` (tour and pricing, user guides, app comparison). Boating Guides, About, Support and the legal pages belong to the whole company.
 - `<!-- app: slipmate -->` (or `radiomate`, `floatmate`) at the top of a page sets its tab icon, title ending, share picture and second menu row. No such line means an Underway Apps page.
 - **Never let an old address die.** When a page moves, add it to `moved` in `build.mjs`, which writes a forwarding page, and to the list in `check-links.mjs`.
@@ -28,7 +29,7 @@ Modern classic (owner's words): navy and white with a light touch of the logo's 
 - Name: **SlipMate** (one word, always).
 - Tagline: **Your boat. Always ready. Wherever you are.**
 - Description: **Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.**
-- SlipMate page headline (owner's words): **The boat maintenance and records app for active owners who want to stay ready, not get ready.** Its tab and search title: **SlipMate: Boat Maintenance App. Your boat. Always ready.**
+- SlipMate page opening line (owner's words, plain text under the screenshots): **The boat maintenance and records app for active owners who want to stay ready, not get ready.** Its tab and search title: **SlipMate: Boat Maintenance App. Your boat. Always ready.**
 - Prices live in `config.json` (`priceAnnual`, `priceMonthly`); pages use `{{priceAnnual}}`, `{{priceMonthly}}`, `{{priceLine}}` and `{{savingNote}}`.
 - Used on the SlipMate page, its browser-tab title and the search description (`build.mjs`). Do not invent new taglines; ask me first.
 

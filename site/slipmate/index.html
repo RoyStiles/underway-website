@@ -188,19 +188,7 @@ h1{font-size:clamp(32px,5vw,42px);line-height:1.12;letter-spacing:-.01em;margin:
 h2{font-size:26px;line-height:1.25;letter-spacing:-.005em;margin:44px 0 10px}
 p,li{color:var(--text)}
 .muted{color:var(--muted)}
-.banner{position:relative;margin:-44px calc(50% - 50vw) 0;min-height:clamp(200px,38vw,380px);overflow:hidden;background:#1E9BF0}
-/* A light shade over the photo so the white text on it stays readable */
-.banner::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,28,64,.82) 0%,rgba(4,28,64,.7) 45%,rgba(4,28,64,.3) 75%,rgba(4,28,64,.15) 100%)}
-.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block}
 .hero .icon{margin-top:-56px;position:relative;border:4px solid var(--bg)}
-/* The tagline, description and Boat Readiness card sit on the photo, centered between the title bar and the top of the app icon (which overlaps the photo by 56px). The photo grows to fit them. */
-.banner-card{position:relative;z-index:2;min-height:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:28px 16px 84px;text-align:center}
-.banner .headline{margin:0;text-wrap:balance;max-width:640px;color:#fff;font-size:36px;font-weight:700;line-height:1.15;text-shadow:0 2px 12px rgba(0,0,0,.65)}
-.banner .price{margin:0 0 6px;text-wrap:balance;max-width:560px;color:#fff;font-size:16px;font-weight:600;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.75)}
-.banner .tagline{margin:0;text-wrap:balance;max-width:620px;color:#fff;font-size:22px;font-weight:700;line-height:1.2;text-shadow:0 2px 12px rgba(0,0,0,.65)}
-.banner .lead{margin:0 0 6px;max-width:560px;color:#fff;font-size:19px;font-weight:600;line-height:1.4;text-shadow:0 1px 8px rgba(0,0,0,.75)}
-.banner .ready{width:100%;max-width:560px;text-align:left;box-shadow:0 8px 28px rgba(0,0,0,.3)}
-@media (max-width:600px){.banner .headline{font-size:24px}.banner .tagline{font-size:19px}.banner .lead{font-size:17px}.banner .price{font-size:15px}}
 .feature{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:center;margin:36px 0}
 .feature img{width:100%;height:auto;border-radius:14px;border:1px solid var(--border);display:block}
 .feature h2{margin-top:0}
@@ -340,7 +328,7 @@ footer :focus-visible{outline-color:#fff}
 @media (max-width:640px){.family{grid-template-columns:1fr}}
 </style>
 </head>
-<body class="home">
+<body class="">
 <header><div class="bar">
   <a class="brand" href="/"><picture><source srcset="/brand/underway-logo-white.webp" media="(prefers-color-scheme:dark)"><img src="/brand/underway-logo.webp" alt="Underway Apps home" width="1000" height="171"></picture></a>
   <div class="menu-wrap">
@@ -366,37 +354,24 @@ footer :focus-visible{outline-color:#fff}
 </div></header>
 <div class="appbar"><div><a class="app-name" href="/slipmate/"><img src="/brand/slipmate-icon.webp" alt="" width="32" height="32"><span class="wordmark">SlipMate</span></a><nav aria-label="SlipMate"><a href="/slipmate/">Overview</a><a href="/slipmate/tour">Tour the App</a><a href="/slipmate/tour#pricing">Pricing</a><a href="/slipmate/user-guides">User Guides</a><a href="/slipmate/boat-management-apps-compared">Compare Apps</a></nav></div></div>
 <main>
-<div class="banner"><img src="/boat-bow.webp" alt="A motor yacht at anchor on calm blue water" width="1536" height="1024">
-<div class="banner-card">
-<h1 class="headline">The boat maintenance and records app for active owners who want to stay ready, not get ready.</h1>
-<p class="tagline">Your boat. Always ready. Wherever you are.</p>
-<p class="lead">Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.</p>
-<p class="price">$59.99 a year or $7.99 a month after a 30-day free trial. Up to two boats, every feature included.</p>
-<div class="card ready" role="img" aria-label="Boat Readiness: Ready. Service all clear, Safety all clear, Parts all stocked, Docs all current.">
-  <div class="top center"><span></span><strong>Boat Readiness</strong><span class="pill">Ready</span></div>
-  <div class="parts">
-    <div class="part"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3.5 17.2a1.8 1.8 0 0 0 2.5 2.5l5.8-5.8a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-.5-.5-2.4z"/></svg><b>Service</b><span>All clear</span></div>
-    <div class="part"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.2 2.9 7.6 7 9 4.1-1.4 7-4.8 7-9V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg><b>Safety</b><span>All clear</span></div>
-    <div class="part"><svg viewBox="0 0 24 24"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg><b>Parts</b><span>All stocked</span></div>
-    <div class="part"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.3 1.7-2 3-2s2.4.7 3 2M14 10h4M14 13h4"/></svg><b>Docs</b><span>All current</span></div>
-  </div>
-</div>
-</div>
-</div>
 <section class="hero">
-  <img class="icon" src="/brand/slipmate-icon.webp" alt="SlipMate app icon">
-  <p class="wordmark">SlipMate</p>
+  <img class="icon" src="/brand/slipmate-icon.webp" alt="SlipMate app icon" width="112" height="112" style="margin-top:0">
+  <h1 class="wordmark">SlipMate</h1>
+  <p class="tagline">Your boat. Always ready. Wherever you are.</p>
+  <p class="lead">Service, parts, safety gear, fuel, trips and documents in one place, even with no signal.</p>
   <div class="stores"><a class="store" href="/app-store.html"><span class="small">Download on the</span><span class="big">App Store</span></a><a class="store" href="/google-play.html"><span class="small">Get it on</span><span class="big">Google Play</span></a></div>
-  <p class="price">$59.99 a year or $7.99 a month after a 30-day free trial. Up to two boats, every feature included. <a href="/slipmate/tour#pricing">Pricing</a></p>
   <div class="qrs"><figure class="qr"><img src="/qr/apple.svg" alt="QR code for the App Store" width="160" height="160"><figcaption>Scan for the App Store</figcaption></figure><figure class="qr"><img src="/qr/google.svg" alt="QR code for Google Play" width="160" height="160"><figcaption>Scan for Google Play</figcaption></figure></div>
   <p class="muted">On your phone? Tap a button above. On a computer? Scan a code with your phone’s camera.</p>
+  <p class="price">$59.99 a year or $7.99 a month after a 30-day free trial. Up to two boats, every feature included. <a href="/slipmate/tour#pricing">Pricing</a></p>
 </section>
 
-<section class="shots" aria-label="App screenshots" tabindex="0">
+<section class="shots" aria-label="App screenshots" tabindex="0" style="margin-top:36px">
   <figure class="shot"><img src="/screenshots/tour-home.png" alt="The Home screen: Boat Readiness, what needs attention, the next float plan and engine hours" loading="lazy"><figcaption>The Home screen: Boat Readiness, what needs attention, the next float plan and engine hours</figcaption></figure>
   <figure class="shot"><img src="/screenshots/tour-hours.png" alt="Updating engine hours, with a separate reading for the port engine, starboard engine and generator" loading="lazy"><figcaption>Updating engine hours, with a separate reading for the port engine, starboard engine and generator</figcaption></figure>
   <figure class="shot"><img src="/screenshots/tour-maintenance.png" alt="The maintenance schedule, sorted by what is due, by date or engine hours" loading="lazy"><figcaption>The maintenance schedule, sorted by what is due, by date or engine hours</figcaption></figure>
 </section>
+
+<p>SlipMate is the boat maintenance and records app for active owners who want to stay ready, not get ready. Whether you’re tied up at the dock or miles from the nearest tower, it keeps the details of your boat at your fingertips: engine hours, service due dates, the spare-parts list and the paperwork the marina asks for.</p>
 
 <div class="grid">
   <div class="card wide"><h3>Setup in minutes</h3><p>Snap a spec sheet, a manual or a work order, and AI suggests your boat’s specs, services, parts and history for you to check and accept. No evening of typing. <a href="/boat-records-with-ai.html">How&nbsp;it&nbsp;works</a></p></div>
@@ -406,26 +381,7 @@ footer :focus-visible{outline-color:#fff}
   <div class="card"><h3>Documents on hand</h3><p>Registration, insurance, manuals and photos, with expiration dates you won’t miss. <a href="/boat-documents-checklist.html">How&nbsp;it&nbsp;works</a></p></div>
 </div>
 
-<div class="feature">
-  <img src="/boat-dock.webp" alt="A motor yacht tied up at a marina slip beside a dock piling and power pedestal" width="1448" height="1303" loading="lazy">
-  <div>
-    <h2>Made for life at the slip</h2>
-    <p>Whether you’re tied up at the dock or miles from the nearest tower, SlipMate keeps the details of your boat at your fingertips: engine hours, service due dates, the spare-parts list and the paperwork the marina asks for.</p>
-  </div>
-</div>
-
-<h2>Guides for boat owners</h2>
-<div class="grid guides">
-  <a class="card" href="/boat-engine-maintenance-schedule.html"><h3>Engine maintenance schedule</h3><p>Service by engine hours and by the calendar, and what to log.</p></a>
-  <a class="card" href="/float-plan.html"><h3>How to file a float plan</h3><p>What to include, who should hold it, and how to close it out.</p></a>
-  <a class="card" href="/boat-safety-gear-checklist.html"><h3>Safety gear checklist</h3><p>What to carry, and which items expire and when.</p></a>
-  <a class="card" href="/boat-spare-parts-checklist.html"><h3>Spare parts to keep aboard</h3><p>The small parts that end most days early, by engine type.</p></a>
-  <a class="card" href="/boat-maintenance-spreadsheet.html"><h3>From spreadsheet to app</h3><p>Lay out your boat records so they work, and bring them into SlipMate.</p></a>
-  <a class="card" href="/boat-records-with-ai.html"><h3>Set up your records with AI</h3><p>What to gather, what AI reads well, and what to check before you accept it.</p></a>
-  <a class="card" href="/boat-documents-checklist.html"><h3>Boat documents to keep aboard</h3><p>Registration, insurance, licenses and registrations, and which ones expire.</p></a>
-  <a class="card" href="/boating-without-signal.html"><h3>Boating without cell signal</h3><p>What to have ready before you lose coverage.</p></a>
-</div>
-<p><a href="/boating-guides.html">All boating guides</a></p>
+<p>See every screen in <a href="/slipmate/tour">Tour the App</a>, or read our <a href="/boating-guides.html">Boating Guides</a> for checklists and how-tos.</p>
 
 <h2>More From Underway Apps</h2>
 <div class="family">
@@ -433,7 +389,7 @@ footer :focus-visible{outline-color:#fff}
   <a class="card app" href="/floatmate"><img src="/brand/floatmate-icon.webp" alt="" width="60" height="60"><span><span class="wordmark">FloatMate</span><span class="line">Share the plan. Keep the log.</span><span class="chip">Coming soon</span></span></a>
 </div>
 
-<h2>Information</h2>
+<h2>SlipMate Information</h2>
 <div class="legal">
   <a href="/privacy.html">Privacy Policy</a>
   <a href="/terms.html">Terms of Use</a>
